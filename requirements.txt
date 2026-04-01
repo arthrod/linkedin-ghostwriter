@@ -50,7 +50,7 @@ langchain-mcp-adapters==0.0.6
 langchain-openai==0.3.11
 langchain-text-splitters==0.3.7
 langchainhub==0.1.21
-langgraph==0.3.21
+langgraph==1.0.10rc1
 langgraph-api==0.0.38
 langgraph-checkpoint==2.0.23
 langgraph-checkpoint-mongodb==0.1.2
